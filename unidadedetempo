@@ -1,0 +1,127 @@
+Texto para decorar
+
+Na fórmula de compasso, o número de cima mostra quantas partes existem dentro do compasso.
+O número de baixo mostra qual figura representa cada parte escrita.
+
+Nos compassos simples, a regra é direta:
+a figura indicada pelo número de baixo é a unidade de tempo.
+
+Exemplo:
+3/4 tem 3 tempos, e o 4 indica a semínima.
+Então a UT é semínima.
+
+Nos compassos compostos, a pegadinha muda:
+o número de baixo mostra a unidade de movimento, ou seja, a menor parte do grupo.
+A unidade de tempo é formada por 3 movimentos juntos, por isso ela é sempre uma figura pontuada.
+
+Exemplo:
+6/8 tem 6 colcheias escritas.
+Mas musicalmente é sentido em 2 tempos grandes.
+Cada tempo tem 3 colcheias, e 3 colcheias formam uma semínima pontuada.
+Então no 6/8:
+
+unidade de movimento = colcheia
+unidade de tempo = semínima pontuada
+unidade de compasso = mínima pontuada
+
+Macete final:
+
+Compasso simples: o tempo divide em 2.
+Compasso composto: o tempo divide em 3.
+
+E mais:
+
+2, 3, 4 em cima geralmente são simples.
+6, 9, 12 em cima geralmente são compostos.
+
+Tabela — compassos simples
+Compasso	Tipo	Unidade de tempo	Unidade de compasso	Como pensar
+2/2	binário simples	mínima	semibreve	2 tempos de mínima
+3/2	ternário simples	mínima	3 mínimas	3 tempos de mínima
+4/2	quaternário simples	mínima	breve / 2 semibreves	4 tempos de mínima
+2/4	binário simples	semínima	mínima	2 tempos de semínima
+3/4	ternário simples	semínima	mínima pontuada	3 tempos de semínima
+4/4 ou C	quaternário simples	semínima	semibreve	4 tempos de semínima
+2/8	binário simples	colcheia	semínima	2 tempos de colcheia
+3/8	ternário simples	colcheia	semínima pontuada	3 tempos de colcheia
+4/8	quaternário simples	colcheia	mínima	4 tempos de colcheia
+Tabela — compassos compostos
+Compasso	Tipo	Unidade de movimento	Unidade de tempo	Unidade de compasso	Como pensar
+6/8	binário composto	colcheia	semínima pontuada	mínima pontuada	2 tempos de 3 colcheias
+9/8	ternário composto	colcheia	semínima pontuada	semibreve pontuada	3 tempos de 3 colcheias
+12/8	quaternário composto	colcheia	semínima pontuada	semibreve pontuada + mínima pontuada	4 tempos de 3 colcheias
+6/4	binário composto	semínima	mínima pontuada	semibreve pontuada	2 tempos de 3 semínimas
+9/4	ternário composto	semínima	mínima pontuada	breve pontuada? / 9 semínimas	3 tempos de 3 semínimas
+12/4	quaternário composto	semínima	mínima pontuada	12 semínimas	4 tempos de 3 semínimas
+6/16	binário composto	semicolcheia	colcheia pontuada	semínima pontuada	2 tempos de 3 semicolcheias
+9/16	ternário composto	semicolcheia	colcheia pontuada	semínima pontuada + colcheia pontuada	3 tempos de 3 semicolcheias
+12/16	quaternário composto	semicolcheia	colcheia pontuada	mínima pontuada	4 tempos de 3 semicolcheias
+Tem compasso muito fora da regra?
+
+Sim. Existem compassos que fogem da regra mais comum.
+
+Os principais são os compassos irregulares, alternados ou assimétricos.
+
+Exemplos:
+
+Compasso	Por que é diferente?
+5/4	pode ser 3+2 ou 2+3
+5/8	pode ser 2+3 ou 3+2
+7/8	pode ser 2+2+3, 3+2+2 ou 2+3+2
+7/4	mistura agrupamentos diferentes
+11/8	geralmente é soma de grupos irregulares
+13/8	também depende do agrupamento interno
+
+Exemplo no 5/8:
+
+Ele não é simples comum nem composto comum.
+Pode ser contado assim:
+
+1-2 / 1-2-3
+
+Ou:
+
+1-2-3 / 1-2
+
+Então a unidade escrita pode ser a colcheia, mas a sensação musical depende do agrupamento.
+
+Pegadinha importante
+
+Nem todo compasso com 8 embaixo é composto.
+
+Exemplo:
+
+3/8 geralmente é simples, porque tem 3 tempos de colcheia.
+Mas em música rápida, às vezes pode ser sentido como 1 tempo grande com 3 subdivisões.
+
+Então, para prova básica, usa assim:
+
+2/8, 3/8, 4/8 = simples
+6/8, 9/8, 12/8 = compostos
+5/8, 7/8, 11/8 = irregulares
+
+Frase para decorar
+
+No simples, o número de baixo dá a unidade de tempo.
+No composto, o número de baixo dá a unidade de movimento.
+A unidade de tempo no composto é pontuada, porque junta três movimentos.
+A unidade de compasso é tudo que cabe dentro do compasso.
+
+Essa frase mata 80% das pegadinhas.
+
+
+Na ccb 
+
+UT é no compasso composto usada a subidivisão dos grupos para ela.
+
+6/8 - UT não é colcheia é a divi
+
+
+| Conceito                    | O que significa                                                                                       | Como responder                                                                                     |
+| --------------------------- | ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| **Unidade de movimento**    | É a menor figura que forma os movimentos internos do compasso. Nos compostos, vem do número de baixo. | Dizer qual figura o número de baixo representa. Exemplo: no **12/8**, o 8 representa **colcheia**. |
+| **Unidade de tempo**        | É a figura que representa cada tempo principal do compasso. Nos compostos, é uma figura pontuada.     | Agrupar 3 unidades de movimento. Exemplo: **3 colcheias = semínima pontuada**.                     |
+| **Quantidade de tempos**    | É quantos tempos principais o compasso possui. Nos compostos, divide o número de cima por 3.          | Exemplo: **12 ÷ 3 = 4 tempos**.                                                                    |
+| **Valor total do compasso** | É tudo que cabe dentro do compasso, conforme a fórmula.                                               | Exemplo: **12/8 = 12 colcheias**.                                                                  |
+| **Unidade de compasso**     | É a figura, ou soma de figuras, que representa o compasso inteiro.                                    | Converter o valor total em uma figura equivalente. Exemplo: **12 colcheias = semibreve pontuada**. |
+
