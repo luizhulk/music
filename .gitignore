@@ -3,3 +3,11 @@ Thumbs.db
 *.tmp
 *.log
 
+# Arquivos originais locais, fora do material organizado do repo.
+/compasso.txt
+/escalas.txt
+/formulacompasso.txt
+/frase
+/ritmos
+/tomesemitom.txt
+/unidadedetempo

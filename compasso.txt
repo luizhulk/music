@@ -1,4 +1,0 @@
-simples: transição de compasso
-dupla: transição coro
-final: finaização do hino
-repetição: volte e repita desde o inicio - exemplo - hino com 3 versos e coro no final. |: hino 1 . 2  :| 3
